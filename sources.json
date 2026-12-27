@@ -1,0 +1,76 @@
+{
+  "database": {
+    "name": "Extra ways",
+    "licence": "ODbL-1.0",
+    "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "credit": "© OpenStreetMap contributors",
+    "credit_url": "https://www.openstreetmap.org/copyright"
+  },
+  "countries": [
+    {
+      "code": "ch",
+      "name": "Switzerland and Liechtenstein",
+      "credit": "© swisstopo",
+      "credit_required": true,
+      "owner": "Federal Office of Topography swisstopo",
+      "dataset": "swissTLM3D",
+      "edition": "2026-02",
+      "licence": "Free geodata of swisstopo, source reference mandatory",
+      "licence_url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
+      "source_url": "https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d",
+      "compared_with": "OpenStreetMap, 2026-12-24"
+    },
+    {
+      "code": "fr",
+      "name": "France: Haut-Rhin, Bas-Rhin, Vosges, Doubs, Territoire de Belfort",
+      "credit": "IGN BD TOPO 2026-09-15",
+      "credit_required": true,
+      "owner": "Institut national de l’information géographique et forestière (IGN)",
+      "dataset": "BD TOPO",
+      "edition": "2026-09-15",
+      "licence": "Licence Ouverte 2.0",
+      "licence_url": "https://github.com/etalab/licence-ouverte/blob/master/LO.md",
+      "source_url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO",
+      "compared_with": "OpenStreetMap, 2026-12-24"
+    },
+    {
+      "code": "de_nw",
+      "name": "Germany: North Rhine-Westphalia",
+      "credit": "Geobasis NRW",
+      "credit_required": false,
+      "owner": "Bezirksregierung Köln, Geobasis NRW",
+      "dataset": "Basis-DLM",
+      "edition": "2026-12",
+      "licence": "Datenlizenz Deutschland Zero 2.0",
+      "licence_url": "https://www.govdata.de/dl-de/zero-2-0",
+      "source_url": "https://www.bezreg-koeln.nrw.de/geobasis-nrw/produkte-und-dienste/landschaftsmodelle/aktuelle-landschaftsmodelle/digitales-basis",
+      "compared_with": "OpenStreetMap, 2026-12-24"
+    },
+    {
+      "code": "de_he",
+      "name": "Germany: Hesse",
+      "credit": "HVBG",
+      "credit_required": false,
+      "owner": "Hessische Verwaltung für Bodenmanagement und Geoinformation (HVBG)",
+      "dataset": "ATKIS-Basis-DLM",
+      "edition": "2026-07",
+      "licence": "Datenlizenz Deutschland Zero 2.0",
+      "licence_url": "https://www.govdata.de/dl-de/zero-2-0",
+      "source_url": "https://www.govdata.de/suche/daten/atkis-basis-dlm9fd4d",
+      "compared_with": "OpenStreetMap, 2026-12-24"
+    },
+    {
+      "code": "be_fl",
+      "name": "Belgium: Flanders",
+      "credit": "© NGI 2026-12-25 © Digitaal Vlaanderen 2026-12-25",
+      "credit_required": true,
+      "owner": "agentschap Digitaal Vlaanderen, Nationaal Geografisch Instituut (NGI)",
+      "dataset": "Wegenregister",
+      "edition": "2026-12-25",
+      "licence": "Modellicentie Gratis Hergebruik v1.0",
+      "licence_url": "https://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0",
+      "source_url": "https://www.vlaanderen.be/datavindplaats/catalogus/wegenregister",
+      "compared_with": "OpenStreetMap, 2026-12-25"
+    }
+  ]
+}
