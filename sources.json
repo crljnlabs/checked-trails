@@ -22,7 +22,7 @@
     },
     {
       "code": "fr",
-      "name": "France: Haut-Rhin, Bas-Rhin, Vosges, Doubs, Territoire de Belfort",
+      "name": "France: Haut-Rhin, Bas-Rhin, Vosges, Doubs, Territoire de Belfort, Jura, Haute-Saône, Meurthe-et-Moselle, Meuse, Moselle",
       "credit": "IGN BD TOPO 2026-09-15",
       "credit_required": true,
       "owner": "Institut national de l’information géographique et forestière (IGN)",
@@ -31,7 +31,7 @@
       "licence": "Licence Ouverte 2.0",
       "licence_url": "https://github.com/etalab/licence-ouverte/blob/master/LO.md",
       "source_url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO",
-      "compared_with": "OpenStreetMap, 2026-12-24"
+      "compared_with": "OpenStreetMap, 2026-12-24 and 2026-12-26"
     },
     {
       "code": "de_nw",

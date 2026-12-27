@@ -34,18 +34,18 @@ the bare ground, which shows ways under trees too. A way is in the list when it 
 it is only probably there, a second, stronger model had to agree. A way that stops halfway, is only the edge of a
 field or a ditch, or cannot be told is not in the list.
 
-| Where                                                             | Missing in OpenStreetMap | In the list |
-| ----------------------------------------------------------------- | ------------------------ | ----------- |
-| Switzerland and Liechtenstein                                     | 13,669                   | 7,648       |
-| France: Haut-Rhin, Bas-Rhin, Vosges, Doubs, Territoire de Belfort | 39,053                   | 16,237      |
-| Germany: North Rhine-Westphalia                                   | 20,640                   | 8,981       |
-| Germany: Hesse                                                    | 53,020                   | 18,227      |
-| Belgium: Flanders                                                 | 9,407                    | 1,291       |
+| Where                                                                                                                    | Missing in OpenStreetMap | In the list |
+| ------------------------------------------------------------------------------------------------------------------------ | ------------------------ | ----------- |
+| Switzerland and Liechtenstein                                                                                            | 13,669                   | 7,648       |
+| France: Haut-Rhin, Bas-Rhin, Vosges, Doubs, Territoire de Belfort, Jura, Haute-Saône, Meurthe-et-Moselle, Meuse, Moselle | 74,950                   | 27,680      |
+| Germany: North Rhine-Westphalia                                                                                          | 20,640                   | 8,981       |
+| Germany: Hesse                                                                                                           | 53,020                   | 18,227      |
+| Belgium: Flanders                                                                                                        | 9,407                    | 1,291       |
 
-To check the check, the stronger model looked again at 210 pieces of accepted ways in each country without knowing what
-the first look had said. It agreed on 92 to 97 of 100.
+To check the check, the stronger model looked again at 210 pieces of accepted ways in each country (630 in France) without
+knowing what the first look had said. It agreed on 92 to 97 of 100.
 
-**`certainty` says how clear a way is:** `clear`, or `probable` when both looks only found it probably there. 15,436 of
+**`certainty` says how clear a way is:** `clear`, or `probable` when both looks only found it probably there. 18,752 of
 the ways are `probable`, and in the second check about one in ten of them was not found again (of the others, one in
 forty). Show them differently on a map: they may be gone.
 
