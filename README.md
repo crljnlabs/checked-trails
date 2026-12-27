@@ -1,11 +1,11 @@
-# Extra ways
+# Checked trails
 
-Paths and tracks that official maps show and [OpenStreetMap](https://www.openstreetmap.org) does not have yet,
-ready to add to a route planner or a map. Made for the route planner of [actlete](https://crljnlabs.com).
+Trails and tracks from official maps that are missing in [OpenStreetMap](https://www.openstreetmap.org), each one
+checked on aerial images, ready to add to a route planner or a map. Made for the route planner of [actlete](https://crljnlabs.com).
 
 - **`sources.json`** and **[ATTRIBUTION.md](ATTRIBUTION.md)**: for every country the source, its edition, its
   licence and the credit it asks for.
-- **The ways** are in the [latest release](https://github.com/crljnlabs/extra-ways/releases/latest):
+- **The ways** are in the [latest release](https://github.com/crljnlabs/checked-trails/releases/latest):
 
 | File                    | What it is                                                                     |
 | ----------------------- | ------------------------------------------------------------------------------ |
@@ -16,7 +16,7 @@ ready to add to a route planner or a map. Made for the route planner of [actlete
 | `SHA256SUMS`            | checksums of all files                                                         |
 
 The addresses never change, for example
-`https://github.com/crljnlabs/extra-ways/releases/latest/download/ch.geojson.gz`.
+`https://github.com/crljnlabs/checked-trails/releases/latest/download/ch.geojson.gz`.
 
 ## What is in the list
 
@@ -24,7 +24,7 @@ A way is in it only when all of this holds:
 
 - No way of OpenStreetMap lies near it, not even a closed, planned or removed one.
 - It is a path or a small road, and the official map knows no traffic restriction for it.
-- Both ends lead to an open way that both maps have, directly or over other extra ways.
+- Both ends lead to an open way that both maps have, directly or over other ways of this list.
 - It does not run between houses or along one, nor over the grounds of a business, allotments, a camp site, a golf
   course, a railway, an airfield or the army.
 - It is nowhere steeper than 40 % (over 50 m), where the source has heights.
